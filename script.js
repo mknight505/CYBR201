@@ -1,5 +1,3 @@
-alert("JavaScript is connected!");
-
 let boxes = document.querySelectorAll("section");
 
 boxes.forEach(function(box) {
@@ -13,4 +11,12 @@ boxes.forEach(function(box) {
     };
 
 });
-              
+
+let button = document.getElementById("topButton");
+
+button.onclick = function() {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+};
