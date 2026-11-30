@@ -1,3 +1,5 @@
+alert("JavaScript is connected!");
+
 let boxes = document.querySelectorAll("section");
 
 boxes.forEach(function(box) {
