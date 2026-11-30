@@ -130,31 +130,6 @@ img {
   border-radius: 6px;
 }
 
-/* Mobile Layout */
-@media (max-width: 700px) {
-  header h1 {
-    font-size: 28px;
-  }
-
-  main {
-    display: block;
-    padding: 0 15px;
-  }
-
-  section {
-    margin-bottom: 20px;
-    padding: 20px;
-  }
-
-  nav ul {
-    gap: 8px;
-  }
-
-  nav a {
-    font-size: 14px;
-  }
-}
-
 /* Accessibility */
 a:focus-visible {
   outline: 2px solid #2675c5;
