@@ -1,13 +1,14 @@
 let boxes = document.querySelectorAll("section");
 
-boxes.forEach(box => {
+boxes.forEach(function(box) {
 
-  box.onmouseover = function() {
-    box.style.backgroundColor = "lightblue";
-};
+    box.onmouseover = function() {
+        box.style.backgroundColor = "lightblue";
+    };
 
-  box.onmouseout = function() {
-    box.style.backgroundColor = "white";
-}
-})
+    box.onmouseout = function() {
+        box.style.backgroundColor = "";
+    };
+
+});
               
