@@ -13,6 +13,16 @@ html {
   scroll-behavior: smooth;
 }
 
+#topButton {
+    background-color: #17365c;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 20px;
+}
+
 body {
   margin: 0;
   font-family: Arial, sans-serif;
